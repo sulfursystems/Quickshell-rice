@@ -24,7 +24,7 @@ if hl.plugin.dynamic_cursors then
 
             -- clockwise offset applied to the angle in degrees
             -- this will apply to ALL shapes
-            offset = 15.0,
+            offset = 18.0,
         },
 
         -- for mode = "tilt"

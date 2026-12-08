@@ -9,6 +9,7 @@ hl.bind("Print", hl.dsp.exec_cmd("qs ipc call screenshot selectAndCopy"))
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("qs ipc call notifications toggle"))
 
 -- Applications.
+hl.bind(mainMod .. " + Backspace", hl.dsp.exec_cmd("hyprctl kill"))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd(programs.browser))
 hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd(programs.terminal))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(programs.fileManager))
@@ -25,7 +26,7 @@ hl.bind(mainMod .. " + G", hl.dsp.layout("togglesplit"))
 hl.bind(
     mainMod .. " + SHIFT + R",
     hl.dsp.exec_cmd(
-        "hyprctl reload && { pkill -x qs || true; sleep 0.2; exec qs; }"
+        "hyprctl reload && { pkill -x qs || true; sleep 0.2; exec qs; hyprpm reload -n; }"
     )
 )
 

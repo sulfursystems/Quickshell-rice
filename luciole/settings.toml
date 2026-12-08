@@ -7,5 +7,6 @@ miller_column_width = 289
 preview_width = 320
 show_hidden = false
 show_permanent_deletion = true
+show_preview = false
 sidebar_width = 166
-view_mode = "miller"
+view_mode = "grid"
