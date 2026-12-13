@@ -9,13 +9,14 @@ hl.bind("Print", hl.dsp.exec_cmd("qs ipc call screenshot selectAndCopy"))
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("qs ipc call notifications toggle"))
 
 -- Applications.
-hl.bind(mainMod .. " + Backspace", hl.dsp.exec_cmd("hyprctl kill"))
+hl.bind(mainMod .. " + SHIFT + C", hl.dsp.exec_cmd("hyprctl kill"))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd(programs.browser))
 hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd(programs.terminal))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(programs.fileManager))
 hl.bind(mainMod .. " + space", hl.dsp.exec_cmd(programs.menu))
 hl.bind(mainMod .. " + SHIFT + V", hl.dsp.exec_cmd("qs ipc call launcher clipboard"))
 hl.bind(mainMod .. " + Z", hl.dsp.exec_cmd(programs.editor))
+hl.bind(mainMod .. " + BACKSPACE", hl.dsp.exec_cmd("qs ipc call launcher power"))
 
 -- Window management.
 hl.bind(mainMod .. " + C", hl.dsp.window.close())
