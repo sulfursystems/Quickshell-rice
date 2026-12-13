@@ -2,7 +2,7 @@
 
 return {
     browser = "zen-browser",
-    terminal = "kitty",
+    terminal = "ghostty",
     fileManager = "luciole",
     editor = "zeditor",
     menu = "quickshell ipc call launcher toggle",
