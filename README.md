@@ -256,3 +256,4 @@ Area screenshots freeze all displays while you select. Press `Escape` to cancel;
 
 - Verify localized and custom XDG user directories in a live Hyprland session (wallpaper selection, restoration, and screenshot saving).
 - Toggle for "Game-mode" in the luncher to toggle off/on the dynamic cursurs and window shaders
+- Bodycam frezing the system keybinds and hindering the reload
